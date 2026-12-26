@@ -2,6 +2,27 @@
 
 A Python/FastAPI LLM gateway that demonstrates how to run, observe, and recover an AI service. It records each generation request in SQLite and exposes reliability and cost metrics through APIs. Both model adapters are simulators: **no API key, paid model, or external service is required.**
 
+## Demo
+
+![LLMOps Observability demo](assets/demo/demo.gif)
+
+One normal request, one provider failure that switches to the fallback model, then the metrics. Providers are simulated.
+
+[Watch the full-quality video](assets/demo/demo.mp4)
+
+<details>
+<summary>Output screenshots</summary>
+
+![The second request fails over to the fallback model.](assets/demo/output-1.png)
+
+*The second request fails over to the fallback model.*
+
+![Latency, error, fallback and cost metrics.](assets/demo/output-2.png)
+
+*Latency, error, fallback and cost metrics.*
+
+</details>
+
 ## Demo screenshots
 
 These screenshots show a local demo using simulated LLM providers.
